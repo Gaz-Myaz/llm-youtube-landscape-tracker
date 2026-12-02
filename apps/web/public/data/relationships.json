@@ -1,38 +1,22 @@
 {
   "edges": [
     {
-      "explanation": "Lex Fridman and Yannic Kilcher overlap around Local Inference, Model Releases; topic-overlap score 0.25.",
+      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.17.",
       "method": "topic_overlap",
       "shared_topics": [
-        {
-          "label": "Local Inference",
-          "score": 0.728,
-          "slug": "local-inference"
-        },
         {
           "label": "Model Releases",
           "score": 0.619,
           "slug": "model-releases"
         }
       ],
-      "similarity_score": 0.25,
+      "similarity_score": 0.167,
       "source": "UCSHZKyawb77ixDdsGog4iWA",
       "target": "UCZHmQk67mSJgfCCTn7xBfew"
     }
   ],
-  "generated_at": "2026-12-01T02:18:03Z",
+  "generated_at": "2026-12-02T11:01:54Z",
   "nodes": [
-    {
-      "id": "UCSHZKyawb77ixDdsGog4iWA",
-      "label": "Lex Fridman",
-      "top_topics": [
-        "Coding Assistants",
-        "AI Agents",
-        "Local Inference",
-        "Safety and Alignment"
-      ],
-      "video_count": 2
-    },
     {
       "id": "UCZHmQk67mSJgfCCTn7xBfew",
       "label": "Yannic Kilcher",
@@ -43,6 +27,16 @@
         "Model Releases"
       ],
       "video_count": 2
+    },
+    {
+      "id": "UCSHZKyawb77ixDdsGog4iWA",
+      "label": "Lex Fridman",
+      "top_topics": [
+        "Coding Assistants",
+        "Safety and Alignment",
+        "Model Releases"
+      ],
+      "video_count": 1
     }
   ],
   "schema_version": "1.0"

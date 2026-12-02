@@ -1,24 +1,23 @@
 {
   "content_hashes": {
-    "channels": "2081c88f17e82095c3df4b70dcbc9223142bda788c039228a899a092d18f4b67",
-    "relationships": "2759a5b6b5fa9265a8c3ae23e7cd0c464480f9bc061ce0a7009759cea0e8563e",
-    "videos": "6c41494398c777e116e8db7344e486f4f3cf3fcd3b4c864f31d14997d5648729"
+    "channels": "53e3f2b86fb259122f18745f1da4481999895fcdc9cc558fe0a29ca9fafca884",
+    "relationships": "9de576902faa2c908c7bfd1d806b88828701ec950a6218f0221fe2ec5aab0aa2",
+    "videos": "7373497f87c38e78a0c19ab836a7de38a75d7f8a99f59fd082e7c9a28d8576bc"
   },
   "cost_rates": {
     "input_usd_per_1m_tokens": 0.3,
     "output_usd_per_1m_tokens": 2.5,
     "source": "default"
   },
-  "error_summary": "Skipped 44 videos before publication because no usable transcript was available: u6UYsl-KEoc: captions unavailable (No transcript provider succeeded for u6UYsl-KEoc. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=u6UYsl-KEoc! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); hwWlEuI359w: captions unavailable (No transcript provider succeeded for hwWlEuI359w. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=hwWlEuI359w! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); 1jPdehG3Hms: captions unavailable (No transcript provider succeeded for 1jPdehG3Hms. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=1jPdehG3Hms! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); 41 more Filtered 2 caption-backed videos outside configured LLM landscape rules: taCVT5vDAk0: no gemini LLM landscape signal; v67plFw1nMw: no gemini LLM landscape signal Used deterministic fallback for 6 provider failures: ZAzWPE9CItg: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; s7d2d8FhevU: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; xHi8PUIVyoo: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; 3 more",
+  "error_summary": "Skipped 45 videos before publication because no usable transcript was available: qDpU-JsDfz4: captions unavailable (No transcript provider succeeded for qDpU-JsDfz4. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=qDpU-JsDfz4! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); u6UYsl-KEoc: captions unavailable (No transcript provider succeeded for u6UYsl-KEoc. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=u6UYsl-KEoc! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); hwWlEuI359w: captions unavailable (No transcript provider succeeded for hwWlEuI359w. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=hwWlEuI359w! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); 42 more Filtered 2 caption-backed videos outside configured LLM landscape rules: taCVT5vDAk0: no gemini LLM landscape signal; v67plFw1nMw: no gemini LLM landscape signal Used deterministic fallback for 5 provider failures: ZAzWPE9CItg: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; xHi8PUIVyoo: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; Dr6jw-WAd9E: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; 2 more",
   "estimated_cost_usd": 0.0,
-  "last_successful_run_at": "2026-12-01T02:18:03Z",
+  "last_successful_run_at": "2026-12-02T11:01:54Z",
   "model": "gemini-2.5-flash",
   "provider": "gemini",
-  "provider_call_count": 6,
-  "provider_fallback_count": 6,
+  "provider_call_count": 5,
+  "provider_fallback_count": 5,
   "provider_fallback_reasons": [
     "ZAzWPE9CItg: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used",
-    "s7d2d8FhevU: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used",
     "xHi8PUIVyoo: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used",
     "Dr6jw-WAd9E: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used",
     "taCVT5vDAk0: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used",
@@ -33,7 +32,7 @@
     "total_tokens": 0
   },
   "videos_failed": 0,
-  "videos_processed": 4,
+  "videos_processed": 3,
   "videos_seen": 50,
-  "videos_skipped": 44
+  "videos_skipped": 45
 }
