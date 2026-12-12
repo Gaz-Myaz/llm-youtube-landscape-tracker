@@ -3,10 +3,15 @@
     {
       "description": "Research-heavy coverage of machine learning papers, model releases, and AI systems.",
       "handle": "@YannicKilcher",
-      "latest_video_at": "2026-03-06T22:07:33Z",
+      "latest_video_at": "1970-01-01T00:00:00Z",
       "thumbnail_url": null,
       "title": "Yannic Kilcher",
       "top_topics": [
+        {
+          "label": "AI Agents",
+          "score": 0.797,
+          "slug": "agents"
+        },
         {
           "label": "Open Source Models",
           "score": 0.768,
@@ -18,18 +23,18 @@
           "slug": "local-inference"
         },
         {
-          "label": "Multimodal",
-          "score": 0.686,
-          "slug": "multimodal"
+          "label": "Fine Tuning",
+          "score": 0.709,
+          "slug": "fine-tuning"
         },
         {
-          "label": "Model Releases",
-          "score": 0.642,
-          "slug": "model-releases"
+          "label": "Multimodal",
+          "score": 0.687,
+          "slug": "multimodal"
         }
       ],
       "url": "https://www.youtube.com/@YannicKilcher",
-      "video_count": 2,
+      "video_count": 3,
       "youtube_channel_id": "UCZHmQk67mSJgfCCTn7xBfew"
     },
     {
@@ -60,6 +65,6 @@
       "youtube_channel_id": "UCSHZKyawb77ixDdsGog4iWA"
     }
   ],
-  "generated_at": "2026-12-11T06:00:34Z",
+  "generated_at": "2026-12-12T06:00:13Z",
   "schema_version": "1.0"
 }
