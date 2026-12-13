@@ -1,7 +1,7 @@
 {
   "edges": [
     {
-      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.11.",
+      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.14.",
       "method": "topic_overlap",
       "shared_topics": [
         {
@@ -10,33 +10,34 @@
           "slug": "model-releases"
         }
       ],
-      "similarity_score": 0.111,
+      "similarity_score": 0.143,
       "source": "UCSHZKyawb77ixDdsGog4iWA",
       "target": "UCZHmQk67mSJgfCCTn7xBfew"
     }
   ],
-  "generated_at": "2026-12-12T06:00:13Z",
+  "generated_at": "2026-12-13T04:36:30Z",
   "nodes": [
-    {
-      "id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "label": "Yannic Kilcher",
-      "top_topics": [
-        "AI Agents",
-        "Open Source Models",
-        "Local Inference",
-        "Fine Tuning"
-      ],
-      "video_count": 3
-    },
     {
       "id": "UCSHZKyawb77ixDdsGog4iWA",
       "label": "Lex Fridman",
       "top_topics": [
         "Coding Assistants",
         "Safety and Alignment",
+        "Evaluation",
         "Model Releases"
       ],
-      "video_count": 1
+      "video_count": 2
+    },
+    {
+      "id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "label": "Yannic Kilcher",
+      "top_topics": [
+        "Open Source Models",
+        "Local Inference",
+        "Multimodal",
+        "Model Releases"
+      ],
+      "video_count": 2
     }
   ],
   "schema_version": "1.0"
