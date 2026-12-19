@@ -1,6 +1,30 @@
 {
   "edges": [
     {
+      "explanation": "Yannic Kilcher and Two Minute Papers overlap around Model Releases, Multimodal, Open Source Models; topic-overlap score 0.60.",
+      "method": "topic_overlap",
+      "shared_topics": [
+        {
+          "label": "Model Releases",
+          "score": 0.687,
+          "slug": "model-releases"
+        },
+        {
+          "label": "Multimodal",
+          "score": 0.692,
+          "slug": "multimodal"
+        },
+        {
+          "label": "Open Source Models",
+          "score": 0.811,
+          "slug": "open-source-models"
+        }
+      ],
+      "similarity_score": 0.6,
+      "source": "UCZHmQk67mSJgfCCTn7xBfew",
+      "target": "UCbfYPyITQ-7l4upoX8nvctg"
+    },
+    {
       "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.14.",
       "method": "topic_overlap",
       "shared_topics": [
@@ -13,9 +37,23 @@
       "similarity_score": 0.143,
       "source": "UCSHZKyawb77ixDdsGog4iWA",
       "target": "UCZHmQk67mSJgfCCTn7xBfew"
+    },
+    {
+      "explanation": "Lex Fridman and Two Minute Papers overlap around Model Releases; topic-overlap score 0.14.",
+      "method": "topic_overlap",
+      "shared_topics": [
+        {
+          "label": "Model Releases",
+          "score": 0.663,
+          "slug": "model-releases"
+        }
+      ],
+      "similarity_score": 0.143,
+      "source": "UCSHZKyawb77ixDdsGog4iWA",
+      "target": "UCbfYPyITQ-7l4upoX8nvctg"
     }
   ],
-  "generated_at": "2026-12-19T05:23:01Z",
+  "generated_at": "2026-12-19T17:14:21Z",
   "nodes": [
     {
       "id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -38,6 +76,17 @@
         "Model Releases"
       ],
       "video_count": 2
+    },
+    {
+      "id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "label": "Two Minute Papers",
+      "top_topics": [
+        "Open Source Models",
+        "Model Releases",
+        "Fine Tuning",
+        "Multimodal"
+      ],
+      "video_count": 1
     }
   ],
   "schema_version": "1.0"

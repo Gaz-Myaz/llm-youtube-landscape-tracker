@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-19T05:23:01Z",
+  "generated_at": "2026-12-19T17:14:21Z",
   "schema_version": "1.0",
   "videos": [
+    {
+      "channel": {
+        "title": "Two Minute Papers",
+        "url": "https://www.youtube.com/@TwoMinutePapers",
+        "youtube_channel_id": "UCbfYPyITQ-7l4upoX8nvctg"
+      },
+      "content_type": "tutorial",
+      "enrichment_status": "ready",
+      "evidence": [
+        {
+          "end_seconds": 151.392,
+          "field_name": "topic",
+          "quote": "Qwen 4 competitive with Open Weights AI",
+          "start_seconds": 145.692,
+          "timestamp_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk&t=145s",
+          "topic_slug": "open-source-models"
+        },
+        {
+          "end_seconds": 95.699,
+          "field_name": "topic",
+          "quote": "DeepSeek does. DeepSeek spreads this",
+          "start_seconds": 90.5,
+          "timestamp_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk&t=90s",
+          "topic_slug": "model-releases"
+        },
+        {
+          "end_seconds": 193.592,
+          "field_name": "topic",
+          "quote": "fine-tuning, or sharing your own",
+          "start_seconds": 188.592,
+          "timestamp_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk&t=188s",
+          "topic_slug": "fine-tuning"
+        }
+      ],
+      "primary_speaker": "Two Minute Papers host",
+      "published_at": "2026-12-08T14:23:44Z",
+      "summary": "This Free AI Just Made AI Subscriptions Look Ridiculous focuses on Open Source Models, Model Releases, Fine Tuning. Key transcript signal: For me, this is one of the year's most anticipated open weights AI releases, Qwen 4.",
+      "thumbnail_url": null,
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "topics": [
+        {
+          "label": "Open Source Models",
+          "relevance_score": 0.855,
+          "slug": "open-source-models"
+        },
+        {
+          "label": "Model Releases",
+          "relevance_score": 0.732,
+          "slug": "model-releases"
+        },
+        {
+          "label": "Fine Tuning",
+          "relevance_score": 0.724,
+          "slug": "fine-tuning"
+        },
+        {
+          "label": "Multimodal",
+          "relevance_score": 0.697,
+          "slug": "multimodal"
+        }
+      ],
+      "transcript_status": "ready",
+      "transcript_text": "For me, this is one of the year's most anticipated open weights AI releases, Qwen 4. It can code really well, write little video games and visualizations for you, and the best part is that we can own this forever for free. No subscriptions, no games with token quotas. Apparently, no one told the Qwen team how the software industry works, and it's glorious. This is the 35 billion mixture of experts model, which Wait a minute. Why is it so big? It's almost twice as big as it should be. That's not going to fit on many GPUs of its target audience. So what is going on? Well, it has something that people call an n-gram, and it is extremely good that it's there. But why? This would need a lot more expensive hardware to run than the previous versions. Forget about a 32 GB card, which is already expensive. So why did they do this? Dear fellow scholars, this is two-minute papers with Dr. K\u00e1roly Zsolnai-Feh\u00e9r. Now imagine a hot dog. I'm pretty hungry, so that's going to be easy. Now the two words separately mean something quite different, right? Hot and dog does not equal hot dog. Well, I hope not. [laughter] So Qwen can bunch these short token combinations together and build cheap lookup memory for them to retrieve from quickly and cheaply. They call it n-gram embedding. It's a variant of what DeepSeek does. DeepSeek spreads this lookup memory across multiple layers, while Qwen puts it into one huge lookup layer near the start. Okay, now what? Well, it's a gigantic table that makes the model smarter. But here's the kicker. For almost free, it remembers common phrases, so the expensive expert layers can spend their time thinking instead of memorizing hot dogs. Finally, an AI architecture that takes breaks seriously. Yummy. And that table does not have to stay in your memory. It can be offloaded to your disk drive. And with that, what is left in the memory is exactly that much less. And, oh baby, we fit into 24 GB of GPU memory. Love it. Now, hold on to your papers, fellow scholars, because this N-gram, new training, and new architecture makes Qwen 4 competitive with Open Weights AI systems that are three to four times its size. That is incredible. Thank you so much for that. And the good news just keeps coming. People are running it on MacBook Airs with 32 gigs of memory and on a bit beefier hardware, it flies. It nailed a tricky curved web design task. And in an independent hallucination test, it is among the best. So, it doesn't make stuff up. And more good news, licensing, Apache 2.0. This is perhaps the best possible license. It says do almost whatever you want. No limitations on commercial use, fine-tuning, or sharing your own version. Now, the preview model did not get this license, but this one got the more permissive one. That is very surprising to me. So, I just wanted to let everyone know who worked on it. And I think I can speak for many of us fellow scholars when I say I really appreciate that. Super important. Thank you. Okay, limitations. In good Qwen fashion, does it overthink like I do before an exam? Oh yes. Also, throughout my tests, it seems to be the absolute best AI system in its category. Now, that does not mean the absolute best AI system generally. In my experiments, when reproducing the legendary OGC simulation paper, I got this. It's a formidable attempt, but not the best. And if you're on Gemini Hydrogen, you get this. Huge difference. So, this is an amazing system, but please don't expect frontier level intelligence. I want to make extremely sure that you fellow scholars know about this. Before jumping into buying expensive hardware for this, try it out online with a provider for a couple of dollars. Get a feel for the system of what you get before you commit to anything. You can also rent a GPU on Lambda and run it there. And just think about this, just a year ago this kind of intelligence lived in billion dollar systems and now it fits on a B fee laptop and we can download it and own it for free forever. They just give it to us for free. No subscriptions, no premium hot dog tiers. Thank you so much for this. Open source and open science forever. What a time to be alive. I use Lambda to reproduce AI research papers often in minutes. It's great to train your own models, fine tune an existing one, run inference, text to image or video easy peasy. Running a deep seek chatbot or agent super fast, super reliable. Lambda gives you powerful Nvidia GPUs to run your own experiments. I test ideas from papers I cover and moments later results. Love it. Seriously, try it out now at lambda.com/papers.",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "youtube_video_id": "9cAkSBXcPUk"
+    },
     {
       "channel": {
         "title": "Yannic Kilcher",
