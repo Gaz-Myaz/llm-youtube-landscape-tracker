@@ -1,8 +1,8 @@
 {
   "content_hashes": {
-    "channels": "ec61f2c0e877082a5373d2ce4eab47829ad8185775f70e805449b31ccf775771",
-    "relationships": "3bb08086ddb91bb32a81f9492f08b6a24af8327a13e5fbb91a114a28d1abf297",
-    "videos": "66f2f4bb15b41ffe4e7612b0f5455fff1d80cc9fd973d852476afbc7afef44af"
+    "channels": "188297123f98e5912bf1ef1130f176e2e55702056e2a0ec250c4b7598533272f",
+    "relationships": "4a5d12929ccb7cea079c7941d60dec1a3c2e91d24f2c3c2f14e2e2f96e721b43",
+    "videos": "9f73fa07bd34a49c8af4855ba2af0fce0e5c9abb788fbb7fdc764a28b7255063"
   },
   "cost_rates": {
     "input_usd_per_1m_tokens": 0.3,
@@ -11,7 +11,7 @@
   },
   "error_summary": "Skipped 44 videos before publication because no usable transcript was available: WsdgTvE8N4A: captions unavailable (No transcript provider succeeded for WsdgTvE8N4A. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=WsdgTvE8N4A! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); OvlxQGTuwow: captions unavailable (No transcript provider succeeded for OvlxQGTuwow. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=OvlxQGTuwow! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); pcAHBLaR3jY: captions unavailable (No transcript provider succeeded for pcAHBLaR3jY. Tried yt_dlp, youtube_transcript_api, whisper. Errors: yt_dlp: yt-dlp found no subtitle track for languages ['en']; youtube_transcript_api: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=pcAHBLaR3jY! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have d); 41 more Filtered 2 caption-backed videos outside configured LLM landscape rules: taCVT5vDAk0: no gemini LLM landscape signal; v67plFw1nMw: no gemini LLM landscape signal Used deterministic fallback for 6 provider failures: 9cAkSBXcPUk: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; ZAzWPE9CItg: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; xHi8PUIVyoo: gemini provider failed (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions); deterministic fallback used; 3 more",
   "estimated_cost_usd": 0.0,
-  "last_successful_run_at": "2026-12-21T05:50:35Z",
+  "last_successful_run_at": "2026-12-21T21:11:25Z",
   "model": "gemini-2.5-flash",
   "provider": "gemini",
   "provider_call_count": 6,
