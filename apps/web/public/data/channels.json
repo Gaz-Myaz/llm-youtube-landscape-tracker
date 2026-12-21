@@ -1,38 +1,6 @@
 {
   "channels": [
     {
-      "description": "Long-form technical interviews with AI researchers and builders.",
-      "handle": "@lexfridman",
-      "latest_video_at": "2026-10-26T22:51:51Z",
-      "thumbnail_url": null,
-      "title": "Lex Fridman",
-      "top_topics": [
-        {
-          "label": "Coding Assistants",
-          "score": 0.771,
-          "slug": "coding-assistants"
-        },
-        {
-          "label": "Safety and Alignment",
-          "score": 0.656,
-          "slug": "safety-alignment"
-        },
-        {
-          "label": "Evaluation",
-          "score": 0.596,
-          "slug": "evals"
-        },
-        {
-          "label": "Model Releases",
-          "score": 0.595,
-          "slug": "model-releases"
-        }
-      ],
-      "url": "https://www.youtube.com/@lexfridman",
-      "video_count": 2,
-      "youtube_channel_id": "UCSHZKyawb77ixDdsGog4iWA"
-    },
-    {
       "description": "Research-heavy coverage of machine learning papers, model releases, and AI systems.",
       "handle": "@YannicKilcher",
       "latest_video_at": "2026-03-06T22:07:33Z",
@@ -95,8 +63,35 @@
       "url": "https://www.youtube.com/@TwoMinutePapers",
       "video_count": 1,
       "youtube_channel_id": "UCbfYPyITQ-7l4upoX8nvctg"
+    },
+    {
+      "description": "Long-form technical interviews with AI researchers and builders.",
+      "handle": "@lexfridman",
+      "latest_video_at": "2026-10-26T22:51:51Z",
+      "thumbnail_url": null,
+      "title": "Lex Fridman",
+      "top_topics": [
+        {
+          "label": "Coding Assistants",
+          "score": 0.771,
+          "slug": "coding-assistants"
+        },
+        {
+          "label": "Safety and Alignment",
+          "score": 0.656,
+          "slug": "safety-alignment"
+        },
+        {
+          "label": "Model Releases",
+          "score": 0.595,
+          "slug": "model-releases"
+        }
+      ],
+      "url": "https://www.youtube.com/@lexfridman",
+      "video_count": 1,
+      "youtube_channel_id": "UCSHZKyawb77ixDdsGog4iWA"
     }
   ],
-  "generated_at": "2026-12-20T17:27:22Z",
+  "generated_at": "2026-12-21T05:50:35Z",
   "schema_version": "1.0"
 }
