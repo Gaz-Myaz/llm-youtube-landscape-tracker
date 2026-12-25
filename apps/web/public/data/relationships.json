@@ -1,7 +1,7 @@
 {
   "edges": [
     {
-      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.17.",
+      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.14.",
       "method": "topic_overlap",
       "shared_topics": [
         {
@@ -10,12 +10,12 @@
           "slug": "model-releases"
         }
       ],
-      "similarity_score": 0.167,
+      "similarity_score": 0.143,
       "source": "UCSHZKyawb77ixDdsGog4iWA",
       "target": "UCZHmQk67mSJgfCCTn7xBfew"
     }
   ],
-  "generated_at": "2026-12-24T18:53:19Z",
+  "generated_at": "2026-12-25T06:12:41Z",
   "nodes": [
     {
       "id": "UCZHmQk67mSJgfCCTn7xBfew",
