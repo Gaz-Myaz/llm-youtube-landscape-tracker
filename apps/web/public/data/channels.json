@@ -3,7 +3,7 @@
     {
       "description": "Research-heavy coverage of machine learning papers, model releases, and AI systems.",
       "handle": "@YannicKilcher",
-      "latest_video_at": "2026-03-06T22:07:33Z",
+      "latest_video_at": "1970-01-01T00:00:00Z",
       "thumbnail_url": null,
       "title": "Yannic Kilcher",
       "top_topics": [
@@ -19,13 +19,18 @@
         },
         {
           "label": "Multimodal",
-          "score": 0.686,
+          "score": 0.687,
           "slug": "multimodal"
         },
         {
           "label": "Model Releases",
           "score": 0.642,
           "slug": "model-releases"
+        },
+        {
+          "label": "Benchmarks",
+          "score": 0.587,
+          "slug": "benchmarks"
         }
       ],
       "url": "https://www.youtube.com/@YannicKilcher",
@@ -60,6 +65,6 @@
       "youtube_channel_id": "UCSHZKyawb77ixDdsGog4iWA"
     }
   ],
-  "generated_at": "2026-12-25T18:50:59Z",
+  "generated_at": "2026-12-26T06:03:34Z",
   "schema_version": "1.0"
 }
