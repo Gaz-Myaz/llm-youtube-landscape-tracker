@@ -1,7 +1,7 @@
 {
   "edges": [
     {
-      "explanation": "Yannic Kilcher and Two Minute Papers overlap around Model Releases, Multimodal; topic-overlap score 0.50.",
+      "explanation": "Yannic Kilcher and Two Minute Papers overlap around Model Releases, Multimodal; topic-overlap score 0.40.",
       "method": "topic_overlap",
       "shared_topics": [
         {
@@ -15,7 +15,7 @@
           "slug": "multimodal"
         }
       ],
-      "similarity_score": 0.5,
+      "similarity_score": 0.4,
       "source": "UCZHmQk67mSJgfCCTn7xBfew",
       "target": "UCbfYPyITQ-7l4upoX8nvctg"
     },
@@ -34,7 +34,7 @@
       "target": "UCbfYPyITQ-7l4upoX8nvctg"
     },
     {
-      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.17.",
+      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.14.",
       "method": "topic_overlap",
       "shared_topics": [
         {
@@ -43,12 +43,12 @@
           "slug": "model-releases"
         }
       ],
-      "similarity_score": 0.167,
+      "similarity_score": 0.143,
       "source": "UCSHZKyawb77ixDdsGog4iWA",
       "target": "UCZHmQk67mSJgfCCTn7xBfew"
     }
   ],
-  "generated_at": "2026-12-27T18:11:44Z",
+  "generated_at": "2026-12-28T06:48:28Z",
   "nodes": [
     {
       "id": "UCZHmQk67mSJgfCCTn7xBfew",
