@@ -3,7 +3,7 @@
     {
       "description": "Research-heavy coverage of machine learning papers, model releases, and AI systems.",
       "handle": "@YannicKilcher",
-      "latest_video_at": "2026-03-06T22:07:33Z",
+      "latest_video_at": "1970-01-01T00:00:00Z",
       "thumbnail_url": null,
       "title": "Yannic Kilcher",
       "top_topics": [
@@ -19,13 +19,18 @@
         },
         {
           "label": "Multimodal",
-          "score": 0.686,
+          "score": 0.687,
           "slug": "multimodal"
         },
         {
           "label": "Model Releases",
           "score": 0.642,
           "slug": "model-releases"
+        },
+        {
+          "label": "Benchmarks",
+          "score": 0.587,
+          "slug": "benchmarks"
         }
       ],
       "url": "https://www.youtube.com/@YannicKilcher",
@@ -33,31 +38,9 @@
       "youtube_channel_id": "UCZHmQk67mSJgfCCTn7xBfew"
     },
     {
-      "description": "Research-focused AI and machine learning explainers.",
-      "handle": "@TwoMinutePapers",
-      "latest_video_at": "2026-12-22T17:09:08Z",
-      "thumbnail_url": null,
-      "title": "Two Minute Papers",
-      "top_topics": [
-        {
-          "label": "Multimodal",
-          "score": 0.693,
-          "slug": "multimodal"
-        },
-        {
-          "label": "Model Releases",
-          "score": 0.594,
-          "slug": "model-releases"
-        }
-      ],
-      "url": "https://www.youtube.com/@TwoMinutePapers",
-      "video_count": 1,
-      "youtube_channel_id": "UCbfYPyITQ-7l4upoX8nvctg"
-    },
-    {
       "description": "Long-form technical interviews with AI researchers and builders.",
       "handle": "@lexfridman",
-      "latest_video_at": "2026-10-26T22:51:51Z",
+      "latest_video_at": "1970-01-01T00:00:00Z",
       "thumbnail_url": null,
       "title": "Lex Fridman",
       "top_topics": [
@@ -80,8 +63,30 @@
       "url": "https://www.youtube.com/@lexfridman",
       "video_count": 1,
       "youtube_channel_id": "UCSHZKyawb77ixDdsGog4iWA"
+    },
+    {
+      "description": "Research-focused AI and machine learning explainers.",
+      "handle": "@TwoMinutePapers",
+      "latest_video_at": "1970-01-01T00:00:00Z",
+      "thumbnail_url": null,
+      "title": "Two Minute Papers",
+      "top_topics": [
+        {
+          "label": "Multimodal",
+          "score": 0.693,
+          "slug": "multimodal"
+        },
+        {
+          "label": "Model Releases",
+          "score": 0.594,
+          "slug": "model-releases"
+        }
+      ],
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "video_count": 1,
+      "youtube_channel_id": "UCbfYPyITQ-7l4upoX8nvctg"
     }
   ],
-  "generated_at": "2026-12-30T19:41:54Z",
+  "generated_at": "2026-12-31T06:33:35Z",
   "schema_version": "1.0"
 }
