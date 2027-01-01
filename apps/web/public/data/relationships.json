@@ -1,21 +1,26 @@
 {
   "edges": [
     {
-      "explanation": "Lex Fridman and Yannic Kilcher overlap around Model Releases; topic-overlap score 0.17.",
+      "explanation": "Yannic Kilcher and Two Minute Papers overlap around Model Releases, Multimodal; topic-overlap score 0.40.",
       "method": "topic_overlap",
       "shared_topics": [
         {
           "label": "Model Releases",
-          "score": 0.619,
+          "score": 0.618,
           "slug": "model-releases"
+        },
+        {
+          "label": "Multimodal",
+          "score": 0.69,
+          "slug": "multimodal"
         }
       ],
-      "similarity_score": 0.167,
-      "source": "UCSHZKyawb77ixDdsGog4iWA",
-      "target": "UCZHmQk67mSJgfCCTn7xBfew"
+      "similarity_score": 0.4,
+      "source": "UCZHmQk67mSJgfCCTn7xBfew",
+      "target": "UCbfYPyITQ-7l4upoX8nvctg"
     }
   ],
-  "generated_at": "2026-12-31T19:59:16Z",
+  "generated_at": "2027-01-01T07:05:37Z",
   "nodes": [
     {
       "id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -29,11 +34,10 @@
       "video_count": 2
     },
     {
-      "id": "UCSHZKyawb77ixDdsGog4iWA",
-      "label": "Lex Fridman",
+      "id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "label": "Two Minute Papers",
       "top_topics": [
-        "Coding Assistants",
-        "Safety and Alignment",
+        "Multimodal",
         "Model Releases"
       ],
       "video_count": 1
