@@ -1,26 +1,6 @@
 {
-  "edges": [
-    {
-      "explanation": "Yannic Kilcher and Two Minute Papers overlap around Model Releases, Multimodal; topic-overlap score 0.40.",
-      "method": "topic_overlap",
-      "shared_topics": [
-        {
-          "label": "Model Releases",
-          "score": 0.618,
-          "slug": "model-releases"
-        },
-        {
-          "label": "Multimodal",
-          "score": 0.69,
-          "slug": "multimodal"
-        }
-      ],
-      "similarity_score": 0.4,
-      "source": "UCZHmQk67mSJgfCCTn7xBfew",
-      "target": "UCbfYPyITQ-7l4upoX8nvctg"
-    }
-  ],
-  "generated_at": "2027-01-02T06:32:39Z",
+  "edges": [],
+  "generated_at": "2027-01-02T18:46:59Z",
   "nodes": [
     {
       "id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -32,15 +12,6 @@
         "Model Releases"
       ],
       "video_count": 2
-    },
-    {
-      "id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "label": "Two Minute Papers",
-      "top_topics": [
-        "Multimodal",
-        "Model Releases"
-      ],
-      "video_count": 1
     }
   ],
   "schema_version": "1.0"
